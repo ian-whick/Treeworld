@@ -1,6 +1,6 @@
 # Treeworld
 
-Sistema de console em Python para uma loja de jogos fictícia, com banco de dados PostgreSQL.
+Loja de jogos eletronicos.
 
 ## Funcionalidades
 
@@ -23,14 +23,15 @@ Sistema de console em Python para uma loja de jogos fictícia, com banco de dado
 Python 3, PostgreSQL, psycopg2, bcrypt, python-dotenv e pwinput.
 
 ## Como executar
-
+#execução das funcionalidades principais do do usuário e de administradores main.py
+#criar conta administrativa admin.py
 ### 1. Requisitos
 - Python 3.10 ou superior
 - PostgreSQL instalado e em execução
 
 ### 2. Baixar o projeto
 ```
-git clone https://github.com/SEU_USUARIO/Treeworld.git
+git clone https://github.com/ian-whick/Treeworld.git
 cd Treeworld
 ```
 
@@ -40,8 +41,6 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
-No Linux ou macOS, o segundo comando é `source .venv/bin/activate`.
-
 ### 4. Criar o banco de dados
 No pgAdmin, DBeaver ou psql, crie o banco:
 ```sql
